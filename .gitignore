@@ -12,3 +12,8 @@ __pycache__/
 .venv/
 *.egg-info/
 src/harnesses/pentest/engine/runs/
+
+# Android
+android/.gradle/
+android/**/build/
+android/local.properties
